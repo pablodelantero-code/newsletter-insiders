@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code (config local)
+.claude/
+
+# Logs y estado local
+log_ejecuciones.txt
+.ultima_ejecucion_semana.txt
+
+# Borradores y temporales de trabajo
+instrucciones_temp.md
+newsletter-borrador*.md
+
+# Datos generados (deja solo 1-2 de ejemplo si quieres, o comenta esta línea)
+newsletter_2026-*.md
