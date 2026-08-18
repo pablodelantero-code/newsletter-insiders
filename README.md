@@ -105,7 +105,7 @@ operaciones_insiders.csv   (histórico deduplicado por num_registro)
 newsletter_AAAA-MM-DD.md   (borrador en Markdown)
 ```
 
-## ⚠️ Esto es un borrador, no un sistema de envío automático
+##  Esto es un borrador, no un sistema de envío automático
 
 `generar_newsletter_semanal.py` **no publica ni envía nada**. Su única
 salida es un archivo Markdown local para revisión manual antes de
